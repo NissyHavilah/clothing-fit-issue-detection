@@ -1,0 +1,18 @@
+# Raw data (too large; downloaded via scripts/download_data.py)
+*.json.gz
+*.json
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db

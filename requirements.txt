@@ -1,0 +1,7 @@
+streamlit==1.63.0
+scikit-learn==1.9.1
+pandas>=2.1
+numpy
+pyarrow
+joblib
+altair
