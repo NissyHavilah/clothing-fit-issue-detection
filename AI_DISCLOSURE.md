@@ -20,6 +20,5 @@
 - Asked for explanations of any concepts I am new to
 
 ## My own contribution
-Chose the topic and the merchandiser framing; ran and reviewed the full analysis; made the
-data-preparation decisions; interpreted all results; organized the repository and deployed the app;
-wrote the final report; and presented and narrated the demo in my own words.
+Chose the topic and the merchandiser framing; worked on, ran and reviewed the full analysis; made the
+data-preparation decisions; worked on EDA; interpreted all results; worked on Streamlit; organized the repository and deployed the app; wrote the final report; and presented and narrated the demo in my own words.
