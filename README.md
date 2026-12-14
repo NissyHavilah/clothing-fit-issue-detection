@@ -99,9 +99,9 @@ Requires Python 3.10+ (deployed with Python 3.11).
     git clone https://github.com/NissyHavilah/clothing-fit-issue-detection.git
     cd clothing-fit-issue-detection
 
-    # 2. (Optional) Create and activate a virtual environment
+    # 2. Create and activate a virtual environment (optional)
     python -m venv .venv
-    .venv\Scripts\activate           # Mac/Linux: source .venv/bin/activate
+    .venv\Scripts\activate           
 
     # 3. Install dependencies
     pip install -r requirements.txt
