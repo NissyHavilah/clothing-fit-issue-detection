@@ -1,5 +1,5 @@
 # Clothing Fit Issue Detection
-**Live app:** http://localhost:8501
+**Live app:** https://clothing-fit-issue-detection.streamlit.app/
 **Final report:** [Final_Report.pdf](Final_Report.pdf)
 
 A Streamlit app that helps merchandising teams at an online clothing retailer find which items
