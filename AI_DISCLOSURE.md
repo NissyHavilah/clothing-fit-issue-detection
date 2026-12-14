@@ -11,7 +11,7 @@
 
 ## Representative prompts
 - "Are there any fashion datasets I can use for text data analysis?"
-- "Help me de-big this code script?"
+- "Help me de-bug this code script?"
 
 ## How I checked AI output
 - Ran code and checked outputs (row counts, missing values, value ranges)
