@@ -144,9 +144,9 @@ then notebook 2. The notebooks also need `matplotlib` and `seaborn` (`pip instal
   rather than customers.
 
 ## AI use
-Generative AI (Claude, by Anthropic) was used for coding support, debugging, app development,
-and documentation. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md). The written report was written
-independently.
+Generative AI (Claude, by Anthropic) was used for coding support, debugging, app development. 
+See [AI_DISCLOSURE.md](AI_DISCLOSURE.md). The written report and recorded demo was
+independently done.
 
 ## References
 - Misra, R., Wan, M., & McAuley, J. (2018). Decomposing fit semantics for product size
