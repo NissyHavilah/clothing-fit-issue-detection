@@ -1,4 +1,3 @@
-# imports
 import streamlit as st
 import pandas as pd
 from pathlib import Path
@@ -6,7 +5,6 @@ import altair as alt
 import numpy as np
 import joblib
 
-# page settings
 st.set_page_config(page_title="Clothing Fit Issue Detection", page_icon="👗", layout="wide")
 
 BASE = Path(__file__).parent
@@ -40,7 +38,6 @@ tfidf, model, results_df, cm_df = load_model()
 VOCAB = np.array(tfidf.get_feature_names_out())
 CLASSES = list(model.classes_)
 
-# sidebar navigation
 st.sidebar.title("👗 Fit Issue Detection")
 page = st.sidebar.radio("Go to", ["Home", "Explore fit problems", "Why it doesn't fit", "Review tagger",
      "Data & preparation", "Model", "Limitations"])
@@ -86,14 +83,12 @@ elif page == "Explore fit problems":
     st.title("Explore fit problems")
     st.write("Filter the reviews, then compare how often items ran small or large.")
 
-    # --- Filters ---
     c1, c2, c3 = st.columns(3)
     groups = c1.multiselect("Garment type", sorted(df["category_group"].unique()))
     occasions = c2.multiselect("Occasion", sorted(df["rented for"].unique()))
     bodies = c3.multiselect("Body type", sorted(df["body type"].unique()))
     st.caption("Leave a filter empty to include everything.")
 
-    # --- Apply filters ---
     sub = df
     if groups:
         sub = sub[sub["category_group"].isin(groups)]
@@ -102,12 +97,10 @@ elif page == "Explore fit problems":
     if bodies:
         sub = sub[sub["body type"].isin(bodies)]
 
-    # --- Handle no matches ---
     if sub.empty:
         st.warning("No reviews match these filters. Try removing one.")
         st.stop()
 
-    # --- Summary numbers for the filtered reviews ---
     share = sub["fit"].value_counts(normalize=True).reindex(FIT_ORDER, fill_value=0)
     m1, m2, m3, m4 = st.columns(4)
     m1.metric("Reviews", f"{len(sub):,}")
@@ -115,12 +108,10 @@ elif page == "Explore fit problems":
     m3.metric("Ran small", f"{share['small'] * 100:.1f}%")
     m4.metric("Ran large", f"{share['large'] * 100:.1f}%")
 
-    # --- Compare fit problems across groups ---
     st.markdown("### Where do fit problems happen?")
     dim_label = st.radio("Compare across", list(DIMENSIONS), horizontal=True)
     dim = DIMENSIONS[dim_label]
 
-    # Keep only groups with enough reviews to be reliable
     counts = sub.groupby(dim).size()
     keep = counts[counts >= 50].index
 
@@ -183,7 +174,6 @@ elif page == "Explore fit problems":
             hide_index=True, width="stretch",
         )
 
-        # Read the actual reviews for one item
         pick = st.selectbox("Read reviews for an item", items.index.tolist())
         examples = sub[(sub["item_id"] == pick) & (sub["fit"] == target)].head(5)
         for _, r in examples.iterrows():
