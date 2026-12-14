@@ -16,7 +16,6 @@
 ## How I checked AI output
 - Ran code and checked outputs (row counts, missing values, value ranges)
 - Accessed data quality before jumping into analysis
-- Tested every app page locally 
 - Asked for explanations of any concepts I am new to
 
 ## My own contribution
